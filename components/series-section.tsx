@@ -2423,6 +2423,30 @@ const seriesData: Series[] = [
             googleDrivePlayUrl: "https://drive.google.com/file/d/1FO8rshF0CQiLXWGIdX-7--HER1DCOA_C/preview",
             googleDriveDownloadUrl: "",
           },
+          {
+    id: "bongo-original-19",
+    title: "Bachelor Point – Season 5 (Episodes 41-48) combined",
+    poster: "/s19id.jpg",
+    description: "চার বন্ধু এক বাড়িতে বাস করে—হাসি, ভুলভাল ও প্রেমাসঙ্কটে ভরা প্রতিদিনের গল্প। এখন ৫ম সিজনের ৪১-৪৮ পর্বে তাদের বেঁচে থাকার নতুন রোমাঞ্চ শুরু হয়েছে!",
+    genre: "Comedy | Drama | Family",
+    year: "2025",
+    rating: "8.1",
+    seasons: [
+      {
+        id: "season-5",
+        title: "season-5 chapter-7",
+        episodes: [
+          {
+            id: "ep 49-56",
+            title: "Episodes 41-56",
+            episode: 1,
+            duration: "2:48:49",
+            trailerUrl: "https://www.youtube.com/watch?v=zh8pKmKJRww",
+            telegramUrl: "https://t.me/c/3117912335/4946",
+            thumbnail: "/s19id.jpg",
+            googleDrivePlayUrl: "https://drive.google.com/file/d/1jP4K5z8pLD6Q4c8sXmg0jBzqJje1drLI/preview",
+            googleDriveDownloadUrl: "",
+          },
         ],
       },
     ],
