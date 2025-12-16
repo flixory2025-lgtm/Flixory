@@ -2429,7 +2429,7 @@ const seriesData: Series[] = [
   },
   {
     id: "bongo-original-19",
-    title: "Bachelor Point – Season 5 (Episodes 41-48) combined",
+    title: "Bachelor Point – Season 5 (Episodes 49-56) combined",
     poster: "/s19id.jpg",
     description: "চার বন্ধু এক বাড়িতে বাস করে—হাসি, ভুলভাল ও প্রেমাসঙ্কটে ভরা প্রতিদিনের গল্প। এখন ৫ম সিজনের ৪১-৪৮ পর্বে তাদের বেঁচে থাকার নতুন রোমাঞ্চ শুরু হয়েছে!",
     genre: "Comedy | Drama | Family",
@@ -2442,7 +2442,7 @@ const seriesData: Series[] = [
         episodes: [
           {
             id: "ep 49-56",
-            title: "Episodes 41-56",
+            title: "Episodes 49-56",
             episode: 1,
             duration: "2:48:49",
             trailerUrl: "https://www.youtube.com/watch?v=zh8pKmKJRww",
